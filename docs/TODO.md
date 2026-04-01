@@ -47,27 +47,27 @@ src/
 
 ## 3. Système de cartes
 - [x] Créer type CardType
-- [ ] Créer cartes monstres
-- [ ] Créer cartes sorts
-- [ ] Créer cartes équipements
-- [ ] Ajouter coût en mana
-- [ ] Ajouter attaque
-- [ ] Ajouter vie
-- [ ] Ajouter capacité spéciale
-- [ ] Ajouter rareté
-- [ ] Ajouter image
+- [x] Créer cartes unités
+- [x] Créer cartes enchantements
+- [x] Créer cartes sorts
+- [x] Ajouter coût en mana
+- [x] Ajouter attaque
+- [x] Ajouter vie
+- [x] Ajouter capacité spéciale
+- [x] Ajouter rareté
+- [x] Ajouter image
 
 Exemple propriétés carte :
-- id
-- name
-- type (monster, spell, equip)
-- manaCost
-- attack
-- health
-- ability
-- description
-- rarity
-- image
+- id:
+- cardName:
+- manaCost:
+- attack?:
+- health?:
+- ability?:
+- description:
+- image:
+- type: "unit" | "spell" | "enchantment" | "token";
+- rarity: "common" | "rare" | "epic" | "legendary";
 
 ---
 
@@ -158,3 +158,6 @@ Exemple propriétés carte :
 - [ ] Boost / poison / stun
 - [ ] Quêtes
 - [ ] Shop de cartes
+
+## 12. Liens utiles
+- https://freefrontend.com/javascript-cards/
