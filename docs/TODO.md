@@ -5,7 +5,7 @@
 - [x] Nettoyer le projet
 - [x] Installer React Router
 - [ ] Installer React DnD (drag & drop)
-- [x] Installer Framer Motion (animations)
+- [ ] Installer Framer Motion (animations)
 - [x] Créer structure dossiers
 
 ---
@@ -46,7 +46,7 @@ src/
 ---
 
 ## 3. Système de cartes
-- [ ] Créer type CardType
+- [x] Créer type CardType
 - [ ] Créer cartes monstres
 - [ ] Créer cartes sorts
 - [ ] Créer cartes équipements
