@@ -1,12 +1,11 @@
 import Card from "./components/Card/Card";
 import { cards } from "./data/cards";
+import Game from "./pages/Game/Game";
 
 function App() {
 	return (
 		<div>
-			{cards.map((card) => (
-				<Card key={card.id} card={card} />
-			))}
+			<Game />
 		</div>
 	);
 }

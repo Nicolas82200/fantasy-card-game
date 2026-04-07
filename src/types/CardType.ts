@@ -1,7 +1,7 @@
 export type CardType = {
 	id: number;
 	cardName: string;
-	manaCost: number;
+	manaCost?: number;
 	attack?: number;
 	health?: number;
 	ability?: string;

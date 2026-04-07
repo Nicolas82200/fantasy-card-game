@@ -7,7 +7,12 @@ import generalImage from "../assets/cardImages/units/general.png";
 import knightImage from "../assets/cardImages/units/knight.png";
 import mountedKnightImage from "../assets/cardImages/units/mountedKnight.png";
 import rainOfArrowsImage from "../assets/cardImages/spells/rainOfArrows.png";
+import rallyingTheTroopssImage from "../assets/cardImages/spells/rallyingTheTroops.png";
+import regroupingTheTroopsImage from "../assets/cardImages/spells/regroupingTheTroops.png";
 import soldierImage from "../assets/cardImages/units/soldier.png";
+import kingImage from "../assets/cardImages/units/king.png";
+import assassinImage from "../assets/cardImages/units/assassin.png";
+import plagueMonkImage from "../assets/cardImages/units/plagueMonk.png";
 
 import type { CardType } from "../types/CardType";
 export const cards: CardType[] = [
@@ -38,7 +43,7 @@ export const cards: CardType[] = [
 		id: 3,
 		cardName: "Campement militaire",
 		manaCost: 3,
-		ability: "Invoque un Guerrier 2/2 à chaque tour.",
+		ability: "Invoque un Soldat 2/2 à chaque tour.",
 		description: "Les armées ont besoin de repos.",
 		image: campmentImage,
 		type: "Enchantement",
@@ -58,8 +63,7 @@ export const cards: CardType[] = [
 		id: 5,
 		cardName: "Archer",
 		manaCost: 2,
-		ability: "Inflige 2 points de dégâts à tout les ennemies.",
-		description: "",
+		description: "Mes flêche touchent toujours leurs cibles",
 		image: bowmanImage,
 		type: "Sort",
 		rarity: "Commun",
@@ -102,7 +106,7 @@ export const cards: CardType[] = [
 	{
 		id: 9,
 		cardName: "Chevalier monté",
-		manaCost: 4,
+		manaCost: 5,
 		attack: 5,
 		health: 6,
 		ability: "Charge : attaque immédiatement.",
@@ -114,7 +118,6 @@ export const cards: CardType[] = [
 	{
 		id: 10,
 		cardName: "Soldat",
-		manaCost: 1,
 		attack: 2,
 		health: 2,
 		description: "Un soldat de base de l'armée du royaume.",
@@ -129,6 +132,67 @@ export const cards: CardType[] = [
 		ability: "Tout vos tireurs inflige brûlure",
 		description: "Le ciel s'assombrit sous les flèches.",
 		image: brazierImage,
+		type: "Sort",
+		rarity: "Rare",
+	},
+	{
+		id: 12,
+		cardName: "Le Roi",
+		manaCost: 5,
+		attack: 6,
+		health: 6,
+		ability: "Tout vos unités gagnent +2/+2.",
+		description:
+			"Quand le Roi arrive sur le champ de bataille tout le monde se tient prêts",
+		image: kingImage,
+		type: "Unité",
+		rarity: "Légendaire",
+	},
+	{
+		id: 13,
+		cardName: "Assassin du royaume",
+		manaCost: 4,
+		attack: 5,
+		health: 1,
+		ability:
+			"Quand l'assasins arrive sur le champ de bataille, il détruit une unité ennemie ciblée.",
+		description:
+			"Ils agissent dans l'ombre pour le bien du royaume. Oû plutôt pour le bien du roi",
+		image: assassinImage,
+		type: "Unité",
+		rarity: "Rare",
+	},
+	{
+		id: 14,
+		cardName: "Moine de la peste",
+		manaCost: 4,
+		attack: 2,
+		health: 2,
+		ability:
+			"Le moine transmet la peste aux unités ennemies. Ils subissent -1/-1",
+		description:
+			"Silhouette silencieuse errant entre vie et mort, il manipule poisons et remèdes interdits. Sa présence affaiblit les ennemis",
+		image: assassinImage,
+		type: "Unité",
+		rarity: "Rare",
+	},
+	{
+		id: 15,
+		cardName: "Cri de guerre",
+		manaCost: 4,
+		ability: "Vos unités sont galavanisées, elle gagne +3/+3",
+		description: "Aux armes soldats !!",
+		image: rallyingTheTroopssImage,
+		type: "Sort",
+		rarity: "Rare",
+	},
+	{
+		id: 15,
+		cardName: "Regroupement",
+		manaCost: 6,
+		ability: "Invoque 3 Soldats 2/2",
+		description: "En formation !",
+		image: rallyingTheTroopssImage,
 		type: "Sort",
 		rarity: "Rare",
 	},
