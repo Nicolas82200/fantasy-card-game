@@ -16,6 +16,7 @@ function Card({ card }: CardProps) {
 				<h2 className="cardName">{card.cardName}</h2>
 
 				{card.ability && <p className="cardAbility">{card.ability}</p>}
+				{card.ability && <hr className="btwAbiltyAndDesc"></hr>}
 				<p className="cardDesc">{card.description}</p>
 				<hr />
 				<div className="rarityAndInfoAndTypeDiv">

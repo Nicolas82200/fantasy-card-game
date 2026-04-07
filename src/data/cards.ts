@@ -22,7 +22,8 @@ export const cards: CardType[] = [
 		manaCost: 1,
 		attack: 2,
 		health: 2,
-		description: "Un soldat de base de l'armée du royaume.",
+		description:
+			"Ni gloire ni médaille. Juste un bouclier, une lame, et l'ordre d'avancer.",
 		image: soldierImage,
 		type: "Unité",
 		rarity: "Commun",
@@ -34,7 +35,8 @@ export const cards: CardType[] = [
 		attack: 2,
 		health: 4,
 		ability: "Toutes vos unités gagnent +1 attaque.",
-		description: "Un grand chef mène toujours à la victoire.",
+		description:
+			"Il n'a pas besoin de crier. Son regard suffit à faire charger mille hommes.",
 		image: generalImage,
 		type: "Unité",
 		rarity: "Commun",
@@ -44,7 +46,8 @@ export const cards: CardType[] = [
 		cardName: "Campement militaire",
 		manaCost: 3,
 		ability: "Invoque un Soldat 2/2 à chaque tour.",
-		description: "Les armées ont besoin de repos.",
+		description:
+			"Derrière chaque grande victoire se cachent des semaines de boue, de froid et de discipline.",
 		image: campmentImage,
 		type: "Enchantement",
 		rarity: "Commun",
@@ -54,7 +57,8 @@ export const cards: CardType[] = [
 		cardName: "Pluie de flèches",
 		manaCost: 2,
 		ability: "Inflige 2 points de dégâts à tout les ennemies.",
-		description: "Le ciel s'assombrit sous les flèches.",
+		description:
+			"Ils n'ont pas vu le soleil se coucher. Seulement l'ombre de mille flèches.",
 		image: rainOfArrowsImage,
 		type: "Sort",
 		rarity: "Commun",
@@ -63,7 +67,7 @@ export const cards: CardType[] = [
 		id: 5,
 		cardName: "Archer",
 		manaCost: 2,
-		description: "Mes flêche touchent toujours leurs cibles",
+		description: "Il ne vise pas l'ennemi. Il vise l'endroit où l'ennemi sera.",
 		image: bowmanImage,
 		type: "Sort",
 		rarity: "Commun",
@@ -74,7 +78,8 @@ export const cards: CardType[] = [
 		manaCost: 4,
 		attack: 5,
 		health: 3,
-		description: "TIREZ ! Tuez-les tous !",
+		description:
+			"Les murailles que les hommes mettent des années à bâtir, elle les réduit en poussière en un instant.",
 		image: catapultImage,
 		type: "Unité",
 		rarity: "Commun",
@@ -86,7 +91,8 @@ export const cards: CardType[] = [
 		health: 2,
 		attack: 4,
 		ability: "Inflige 2 points de dégâts à une unité ennemie.",
-		description: "Les carreaux percent les armures.",
+		description:
+			"L'armure n'est qu'une promesse. Le carreau d'arbalète, une vérité.",
 		image: crossbowmanImage,
 		type: "Sort",
 		rarity: "Rare",
@@ -98,7 +104,8 @@ export const cards: CardType[] = [
 		attack: 4,
 		health: 4,
 		ability: "Charge : attaque immédiatement.",
-		description: "La cavalerie renverse les batailles.",
+		description:
+			"Pas de cheval. Pas de recul. Juste l'acier et la volonté de ne jamais tomber.",
 		image: knightImage,
 		type: "Unité",
 		rarity: "Rare",
@@ -110,7 +117,8 @@ export const cards: CardType[] = [
 		attack: 5,
 		health: 6,
 		ability: "Charge : attaque immédiatement.",
-		description: "La cavalerie renverse les batailles.",
+		description:
+			"Le sol tremble avant même qu'il frappe. C'est suffisant pour briser les rangs.",
 		image: mountedKnightImage,
 		type: "Unité",
 		rarity: "Rare",
@@ -120,7 +128,8 @@ export const cards: CardType[] = [
 		cardName: "Soldat",
 		attack: 2,
 		health: 2,
-		description: "Un soldat de base de l'armée du royaume.",
+		description:
+			"Ni gloire ni médaille. Juste un bouclier, une lame, et l'ordre d'avancer.",
 		image: soldierImage,
 		type: "Jeton",
 		rarity: "Commun",
@@ -130,7 +139,8 @@ export const cards: CardType[] = [
 		cardName: "Brasier",
 		manaCost: 3,
 		ability: "Tout vos tireurs inflige brûlure",
-		description: "Le ciel s'assombrit sous les flèches.",
+		description:
+			"Le feu ne distingue pas le juste du traître. Il consume, c'est tout.",
 		image: brazierImage,
 		type: "Sort",
 		rarity: "Rare",
@@ -141,9 +151,9 @@ export const cards: CardType[] = [
 		manaCost: 5,
 		attack: 6,
 		health: 6,
-		ability: "Tout vos unités gagnent +2/+2.",
+		ability: "Toutes vos unités gagnent +2/+2.",
 		description:
-			"Quand le Roi arrive sur le champ de bataille tout le monde se tient prêts",
+			"Sa couronne ne le protège pas. C'est la peur qu'il inspire qui le rend invincible.",
 		image: kingImage,
 		type: "Unité",
 		rarity: "Légendaire",
@@ -157,7 +167,7 @@ export const cards: CardType[] = [
 		ability:
 			"Quand l'assasins arrive sur le champ de bataille, il détruit une unité ennemie ciblée.",
 		description:
-			"Ils agissent dans l'ombre pour le bien du royaume. Oû plutôt pour le bien du roi",
+			"On ne l'entend jamais arriver. On ne le voit jamais partir. On trouve seulement ce qu'il laisse derrière.",
 		image: assassinImage,
 		type: "Unité",
 		rarity: "Rare",
@@ -171,8 +181,8 @@ export const cards: CardType[] = [
 		ability:
 			"Le moine transmet la peste aux unités ennemies. Ils subissent -1/-1",
 		description:
-			"Silhouette silencieuse errant entre vie et mort, il manipule poisons et remèdes interdits. Sa présence affaiblit les ennemis",
-		image: assassinImage,
+			"Il ne tue pas. Il laisse la maladie faire ce travail, lentement, sûrement, sans pitié.",
+		image: plagueMonkImage,
 		type: "Unité",
 		rarity: "Rare",
 	},
@@ -180,19 +190,21 @@ export const cards: CardType[] = [
 		id: 15,
 		cardName: "Cri de guerre",
 		manaCost: 4,
-		ability: "Vos unités sont galavanisées, elle gagne +3/+3",
-		description: "Aux armes soldats !!",
+		ability: "Vos unités sont galavanisées, elles gagnent +3/+3",
+		description:
+			"Ce n'est pas le nombre qui gagne les batailles. C'est le moment où chaque homme décide de mourir debout.",
 		image: rallyingTheTroopssImage,
 		type: "Sort",
 		rarity: "Rare",
 	},
 	{
-		id: 15,
+		id: 16,
 		cardName: "Regroupement",
 		manaCost: 6,
 		ability: "Invoque 3 Soldats 2/2",
-		description: "En formation !",
-		image: rallyingTheTroopssImage,
+		description:
+			"Une armée dispersée n'est qu'une foule. Reformez les rangs — redevenez une tempête.",
+		image: regroupingTheTroopsImage,
 		type: "Sort",
 		rarity: "Rare",
 	},
